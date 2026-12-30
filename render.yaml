@@ -1,0 +1,11 @@
+# Render yayın ayarları
+services:
+  - type: web
+    name: kampus-kayip-esya
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 22.24.0
