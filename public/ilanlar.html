@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İlanlar | Kampüs Kayıp Eşya</title>
+  <link rel="icon" href="/simge.svg">
+  <link rel="stylesheet" href="/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="/css/stil.css">
+</head>
+<body>
+  <header id="ust-menu"></header>
+  <main id="icerik">
+    <div class="container bolum">
+      <h1>İlanlar</h1>
+      <form id="filtre" class="filtre" role="search">
+        <div><label class="form-label" for="ara">Ara</label>
+          <input class="form-control" id="ara" name="ara" type="search" placeholder="Eşya, yer veya açıklama"></div>
+        <div><label class="form-label" for="tur">İlan türü</label>
+          <select class="form-select" id="tur" name="tur"><option value="">Hepsi</option><option value="kayip">Kayıp</option><option value="bulundu">Bulundu</option></select></div>
+        <div><label class="form-label" for="kategori">Kategori</label>
+          <select class="form-select" id="kategori" name="kategori"><option value="">Hepsi</option></select></div>
+        <div><label class="form-label" for="durum">Durum</label>
+          <select class="form-select" id="durum" name="durum"><option value="">Hepsi</option><option value="acik">Açık</option><option value="teslim">Teslim edildi</option></select></div>
+        <button class="btn btn-cizgi" type="reset">Temizle</button>
+      </form>
+      <div id="uyari"></div>
+      <p id="sonuc-sayisi" aria-live="polite"></p>
+      <div class="etiketler" id="liste"></div>
+    </div>
+  </main>
+  <footer id="alt-bilgi"></footer>
+
+  <script src="/vendor/bootstrap.bundle.min.js"></script>
+  <script src="/js/yardimcilar.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/bilesenler/Bilesen.js"></script>
+  <script src="/js/bilesenler/SiteCercevesi.js"></script>
+  <script src="/js/bilesenler/Uyari.js"></script>
+  <script src="/js/bilesenler/IlanEtiketi.js"></script>
+  <script src="/js/bilesenler/IlanFormu.js"></script>
+  <script src="/js/sayfalar/ilanlar.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nasıl çalışır? | Kampüs Kayıp Eşya</title>
+  <link rel="icon" href="/simge.svg">
+  <link rel="stylesheet" href="/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="/css/stil.css">
+</head>
+<body>
+  <header id="ust-menu"></header>
+  <main id="icerik">
+    <div class="container bolum dar">
+      <h1>Nasıl çalışır?</h1>
+      <ol class="adimlar">
+        <li><h2>İlan ver</h2><p>Kaybettiğin veya bulduğun eşyayı, yerini ve tarihini yaz.</p></li>
+        <li><h2>Kodunu sakla</h2><p>İlanını yalnızca sana verilen yönetim koduyla açabilirsin.</p></li>
+        <li><h2>Mesajları oku</h2><p>Eşyayı tanıyan kişi ilandan mesaj yazar, sen de ona ulaşırsın.</p></li>
+        <li><h2>Teslim edildi yap</h2><p>Eşya sahibine ulaşınca ilanı kapat, böylece yeni mesaj gelmez.</p></li>
+      </ol>
+      <h2 class="mt-5">Sık sorulanlar</h2>
+      <div class="accordion" id="sorular">
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#s1" aria-expanded="false" aria-controls="s1">Bulduğum eşyanın gerçek sahibini nasıl anlarım?</button></h3>
+          <div id="s1" class="accordion-collapse collapse" data-bs-parent="#sorular"><div class="accordion-body">Sana ulaşan kişiye eşyayı nerede kaybettiğini ve ilanda yazmayan bir ayrıntıyı sor. Bulduğun yer ilanda görünmediği için doğru cevabı yalnızca sahibi bilir.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#s2" aria-expanded="false" aria-controls="s2">Yönetim kodumu kaybettim, ne yapmalıyım?</button></h3>
+          <div id="s2" class="accordion-collapse collapse" data-bs-parent="#sorular"><div class="accordion-body">Kod yeniden gösterilemez, çünkü veritabanında kodun kendisi değil özeti tutulur. Yeni bir ilan verebilirsin.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#s3" aria-expanded="false" aria-controls="s3">İletişim bilgimi kimler görür?</button></h3>
+          <div id="s3" class="accordion-collapse collapse" data-bs-parent="#sorular"><div class="accordion-body">Mesaj formuna yazdığın e-posta veya telefonu yalnızca ilan sahibi, kendi koduyla girince görür. Kendi ilanına yazdığın iletişim bilgisini ise herkes görür.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#s4" aria-expanded="false" aria-controls="s4">Siteyi denemek için hazır bir ilan var mı?</button></h3>
+          <div id="s4" class="accordion-collapse collapse" data-bs-parent="#sorular"><div class="accordion-body">Evet. “İlanımı yönet” sayfasında 6 numaralı örnek ilanı <strong>DENEME24</strong> koduyla açabilirsin. Örnek ilanlardaki kişiler ve eşyalar uydurmadır.</div></div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer id="alt-bilgi"></footer>
+
+  <script src="/vendor/bootstrap.bundle.min.js"></script>
+  <script src="/js/yardimcilar.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/bilesenler/Bilesen.js"></script>
+  <script src="/js/bilesenler/SiteCercevesi.js"></script>
+  <script src="/js/bilesenler/Uyari.js"></script>
+</body>
+</html>

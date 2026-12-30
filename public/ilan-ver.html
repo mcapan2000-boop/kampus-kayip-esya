@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İlan ver | Kampüs Kayıp Eşya</title>
+  <link rel="icon" href="/simge.svg">
+  <link rel="stylesheet" href="/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="/css/stil.css">
+</head>
+<body>
+  <header id="ust-menu"></header>
+  <main id="icerik">
+    <div class="container bolum dar">
+      <div id="form-bolumu">
+        <h1>İlan ver</h1>
+        <p>Üyelik gerekmez. İlanı yayınlayınca sana bir yönetim kodu verilir.</p>
+        <div id="uyari"></div>
+        <div class="kutu" id="form"></div>
+      </div>
+      <section id="sonuc" class="kutu" tabindex="-1" hidden>
+        <h1>İlanın yayında</h1>
+        <p>Bu kodu şimdi not al. Mesajları okumak, ilanı düzenlemek ve silmek için gerekir, bir daha gösterilmez.</p>
+        <dl class="kod-karti">
+          <div><dt>İlan no</dt><dd id="yeni-numara"></dd></div>
+          <div><dt>Yönetim kodu</dt><dd id="yeni-kod"></dd></div>
+        </dl>
+        <button class="btn btn-ana" id="kopyala" type="button">Kopyala</button>
+        <a class="btn btn-cizgi" id="ilana-git" href="ilanlar.html">İlanı gör</a>
+      </section>
+    </div>
+  </main>
+  <footer id="alt-bilgi"></footer>
+
+  <script src="/vendor/bootstrap.bundle.min.js"></script>
+  <script src="/js/yardimcilar.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/bilesenler/Bilesen.js"></script>
+  <script src="/js/bilesenler/SiteCercevesi.js"></script>
+  <script src="/js/bilesenler/Uyari.js"></script>
+  <script src="/js/bilesenler/IlanFormu.js"></script>
+  <script src="/js/sayfalar/ilan-ver.js"></script>
+</body>
+</html>

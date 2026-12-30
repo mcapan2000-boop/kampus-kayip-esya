@@ -1,0 +1,12 @@
+{
+  "name": "kampus-kayip-esya",
+  "version": "1.0.0",
+  "description": "Web Tasarımı ve Programlama (BLM301) final projesi",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "author": "Muhammet Emin Çapan",
+  "license": "ISC",
+  "dependencies": { "sqlite3": "^6.0.1" },
+  "overrides": { "tar": "^8.2.1" }
+}

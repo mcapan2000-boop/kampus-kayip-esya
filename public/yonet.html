@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İlanımı yönet | Kampüs Kayıp Eşya</title>
+  <link rel="icon" href="/simge.svg">
+  <link rel="stylesheet" href="/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="/css/stil.css">
+</head>
+<body>
+  <header id="ust-menu"></header>
+  <main id="icerik">
+    <div class="container bolum">
+      <h1>İlanımı yönet</h1>
+      <div id="uyari"></div>
+      <form id="giris" class="kutu giris-formu" novalidate>
+        <p>İlan verirken aldığın numarayı ve kodu yaz.</p>
+        <label class="form-label" for="numara">İlan no</label>
+        <input class="form-control" id="numara" name="numara" inputmode="numeric" maxlength="9">
+        <label class="form-label mt-3" for="kod">Yönetim kodu</label>
+        <input class="form-control kod-alani" id="kod" name="kod" maxlength="8" autocomplete="off">
+        <button class="btn btn-ana mt-4" type="submit">İlanı aç</button>
+      </form>
+      <div id="panel" class="row gy-5 gx-lg-5" hidden>
+        <div class="col-lg-4">
+          <div id="etiket"></div>
+          <div class="d-grid gap-2 mt-4">
+            <button class="btn btn-ana" id="teslim" type="button"></button>
+            <button class="btn btn-sil" type="button" data-bs-toggle="modal" data-bs-target="#sil-penceresi">İlanı sil</button>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <h2>Gelen mesajlar (<span id="mesaj-sayisi">0</span>)</h2>
+          <ul class="mesajlar" id="mesajlar"></ul>
+          <h2 class="mt-5">İlanı düzenle</h2>
+          <div class="kutu" id="form"></div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="sil-penceresi" tabindex="-1" aria-labelledby="sil-basligi" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+        <div class="modal-body">
+          <h2 id="sil-basligi">İlan silinsin mi?</h2>
+          <p>İlan ve gelen mesajlar kalıcı olarak silinir. Eşya sahibine ulaştıysa silmek yerine “Teslim edildi yap” düğmesini kullanabilirsin.</p>
+          <button class="btn btn-cizgi" type="button" data-bs-dismiss="modal">Vazgeç</button>
+          <button class="btn btn-sil" id="sil-onayla" type="button">İlanı sil</button>
+        </div>
+      </div></div>
+    </div>
+  </main>
+  <footer id="alt-bilgi"></footer>
+
+  <script src="/vendor/bootstrap.bundle.min.js"></script>
+  <script src="/js/yardimcilar.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/bilesenler/Bilesen.js"></script>
+  <script src="/js/bilesenler/SiteCercevesi.js"></script>
+  <script src="/js/bilesenler/Uyari.js"></script>
+  <script src="/js/bilesenler/IlanEtiketi.js"></script>
+  <script src="/js/bilesenler/IlanFormu.js"></script>
+  <script src="/js/sayfalar/yonet.js"></script>
+</body>
+</html>

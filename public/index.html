@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kampüs Kayıp Eşya</title>
+  <link rel="icon" href="/simge.svg">
+  <link rel="stylesheet" href="/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="/css/stil.css">
+</head>
+<body>
+  <header id="ust-menu"></header>
+  <main id="icerik">
+    <section class="giris">
+      <div class="container">
+        <h1>Kaybettiğin eşyayı biri bulmuş olabilir.</h1>
+        <form class="arama" action="ilanlar.html" role="search">
+          <label class="visually-hidden" for="ara">Eşya ara</label>
+          <input class="form-control" id="ara" name="ara" type="search" placeholder="Anahtar, kulaklık, kütüphane">
+          <button class="btn btn-vurgu" type="submit">İlanlarda ara</button>
+        </form>
+        <p id="ozet">Kampüste kaybolan ve bulunan eşyaların ortak listesi.</p>
+      </div>
+    </section>
+    <section class="aski">
+      <div class="container">
+        <div id="uyari"></div>
+        <h2 class="visually-hidden">Son ilanlar</h2>
+        <div class="etiketler" id="son-ilanlar"></div>
+        <a class="tumu" href="ilanlar.html">Bütün ilanları gör</a>
+      </div>
+    </section>
+    <section class="container bolum">
+      <div class="row g-4">
+        <div class="col-md-6"><div class="yol yol-kayip">
+          <h2>Bir şey mi kaybettin?</h2>
+          <p>Önce ilanlara bak. Eşyan listede yoksa nerede ve ne zaman kaybettiğini yaz.</p>
+          <a class="btn btn-acik" href="ilan-ver.html?tur=kayip">Kayıp ilanı ver</a>
+        </div></div>
+        <div class="col-md-6"><div class="yol yol-bulundu">
+          <h2>Bir şey mi buldun?</h2>
+          <p>Bulduğun yer ilanda gizli kalır. Sahibi sana telefonla veya siteden mesajla ulaşsın.</p>
+          <a class="btn btn-acik" href="ilan-ver.html?tur=bulundu">Bulundu ilanı ver</a>
+        </div></div>
+      </div>
+    </section>
+  </main>
+  <footer id="alt-bilgi"></footer>
+
+  <script src="/vendor/bootstrap.bundle.min.js"></script>
+  <script src="/js/yardimcilar.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/bilesenler/Bilesen.js"></script>
+  <script src="/js/bilesenler/SiteCercevesi.js"></script>
+  <script src="/js/bilesenler/Uyari.js"></script>
+  <script src="/js/bilesenler/IlanEtiketi.js"></script>
+  <script src="/js/sayfalar/anasayfa.js"></script>
+</body>
+</html>
